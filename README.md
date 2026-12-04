@@ -1,2 +1,5 @@
-# coreflow-windows-downloads
-Public Windows installer releases for CoreFlow Messaging.
+# Manzom for Windows | منظوم لويندوز
+
+Official Windows installer releases for Manzom.
+
+[Download Manzom · تحميل منظوم](https://manzomsystem.com/downloads)
